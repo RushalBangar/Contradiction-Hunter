@@ -1,0 +1,6 @@
+{
+  "name": "Contradiction Hunter",
+  "description": "Cross-statement fact checker that extracts structured claims, highlights conflicting excerpts side by side, maps timelines, and tracks benchmark accuracy using synthetic case data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
